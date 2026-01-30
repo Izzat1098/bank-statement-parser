@@ -1,0 +1,10 @@
+[project]
+name = "bank-statement-parser"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "camelot-py[base]>=1.0.9",
+    "pytest>=9.0.2",
+]
